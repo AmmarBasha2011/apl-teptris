@@ -3,7 +3,7 @@
  "package": "teptris",
  "version": "1.0.0",
  "title": "مكتبة teptris للغة APL",
- "description": "مكتبة teptris للغة APL. كلمات عربية للغة APL تلف حزمة teptris.",
+ "description": "قراءة TOML بسرعة امتداد C بأسماء عربية: التحليل والخطّة.",
  "entry": "teptris_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
